@@ -1,0 +1,14 @@
+type Query {
+	story(id: ID!): Story
+}
+
+type Story {
+	id: ID!
+	title: String!
+	author: Author!
+}
+
+type Author {
+	id: ID!
+	name: String!
+}
