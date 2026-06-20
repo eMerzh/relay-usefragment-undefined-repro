@@ -23,7 +23,7 @@
 		"graphql": "16.14.0",
 		"relay-compiler": "21.0.0",
 		"typescript": "^6.0.0",
-		"vite": "^8.0.0",
+		"vite": "^8.0.16",
 		"vite-plugin-relay-lite": "0.12.0"
 	}
 }
